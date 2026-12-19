@@ -193,7 +193,10 @@ is run.
 - Training time depends on the selected hardware and runtime
   availability.
 
-**Execution status:** The project structure, dataset formatting, split
-consistency, and Python syntax were checked when the package was
-prepared. A complete end-to-end training run was not performed as part
-of package preparation.
+## Execution Status
+
+The project was successfully executed, and experimental results were obtained for the SVM, AraBERT, and XLM-R models. The dataset formatting, train/validation/test splits, and Python code structure were checked.
+
+The previously trained models and their evaluation results were saved. Additional performance analysis is provided separately and can be executed using the saved model checkpoints.
+
+**Note:** The performance analysis module is separate from the original training pipeline and does not require retraining the models for inference-related measurements.
