@@ -1,0 +1,2 @@
+model,device,test_samples,model_size_mb,model_load_seconds,inference_seconds_mean,inference_seconds_std,inference_ms_per_sample,peak_process_ram_mb,peak_gpu_allocated_mb,peak_gpu_reserved_mb
+XLM-RoBERTa,cuda,636,1076.9996910095215,31.293985371999952,1.9255763356666573,0.010735748439104312,3.0276357479035494,2638.9296875,1114.38427734375,1190.0

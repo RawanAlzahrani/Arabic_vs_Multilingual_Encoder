@@ -1,0 +1,2 @@
+model,device,test_samples,model_size_mb,model_load_seconds,inference_seconds_mean,inference_seconds_std,inference_ms_per_sample,peak_process_ram_mb,peak_gpu_allocated_mb,peak_gpu_reserved_mb
+AraBERT,cuda,636,517.4569444656372,21.10385181299995,1.3847838796666376,0.03874201720072779,2.1773331441299333,1521.57421875,554.201171875,610.0
